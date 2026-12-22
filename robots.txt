@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://sangboom.github.io/sitemap.xml
