@@ -1,189 +1,198 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  name: Sangbeom Lee
+  email: saturnbeom@gm.gist.ac.kr
+  location: Gwangju, South Korea
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: Sangboom
+    - network: Google Scholar
+      username: 8FATHWYAAAAJ
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
-        highlights:
-          - Description 1.
-          - Description 2.
+      - institution: Gwangju Institute of Science and Technology (GIST)
+        location: Gwangju, South Korea
+        url: https://www.gist.ac.kr/
+        area: School of Integrated Technology
+        studyType: Integrated M.S.–Ph.D.
+        degree: M.S.–Ph.D.
+        start_date: 2022-09
+        end_date: present
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
+      - institution: Gwangju Institute of Science and Technology (GIST)
+        location: Gwangju, South Korea
+        url: https://www.gist.ac.kr/
+        area: School of Electrical Engineering and Computer Science
+        studyType: B.S.
+        degree: B.S.
+        start_date: 2018-03
+        end_date: 2022-08
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
-        highlights:
-          - Relativity
-          - Description 2.
+      - company: Artificial Intelligence Laboratory, GIST
+        position: Research Intern
+        location: Gwangju, South Korea
+        start_date: 2020-09
+        end_date: 2022-08
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+      - company: Computer Vision Laboratory, GIST
+        position: Research Intern
+        location: Gwangju, South Korea
+        start_date: 2020-01
+        end_date: 2020-05
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+      - name: "Edge AI Software for Autonomous Robots"
+        start_date: 2024
+        end_date: 2027
+        url: https://ailab.gist.ac.kr/projects/edge-ai-autonomous-robots/
+        summary: "**Project Team Lead.** Edge AI software that lets autonomous robots process changes in their surroundings and tasks at a nearby edge with low latency, improving the success rate of complex tasks in daily life spaces."
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: "Digital Twin Care Platform for the Elderly"
+        start_date: 2024
+        end_date: 2029
+        url: https://ailab.gist.ac.kr/projects/digital-twin-care/
+        summary: "An integrated digital care platform that combines AI and robots to support continuous, patient-specific care for frail older adults and to reduce the workload of care staff."
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: "Open Simulator for SDx Intelligence"
+        start_date: 2024
+        end_date: 2027
+        url: https://ailab.gist.ac.kr/projects/sdx-open-simulator/
+        summary: "Core technology for an open simulator platform in which intelligence for robots and mobile platforms can be developed virtually and validated on real hardware."
+
+      - name: "Human-Robot Shared Work Data"
+        date: 2024
+        url: https://ailab.gist.ac.kr/projects/human-robot-work-data/
+        summary: "An image–text dataset of the varied expressions people use to refer to objects, built so that robots can recognize the intended object in shared workspaces."
+
+      - name: "Occluded Object Dataset"
+        date: 2022
+        url: https://ailab.gist.ac.kr/projects/occluded-object-dataset/
+        summary: "A robot vision dataset of 200 objects covering 3D scans, cluttered and occluded scenes, and grasps by robots and people."
+
+      - name: "Shared Autonomy for Robotic Assembly"
+        start_date: 2020
+        end_date: 2023
+        url: https://ailab.gist.ac.kr/projects/shared-autonomy-assembly/
+        summary: "Shared autonomy technology for robotic assembly in unstructured environments, developed with Korea University."
+
+    Publications:
+      - title: "Self-Error Estimation and Dual Refinement Plug-in for High-Quality Instance Segmentation"
+        authors:
+          - Sangbeom Lee
+          - Seunghyeok Back
+          - Kangmin Kim
+          - Sungho Shin
+          - Kyoobin Lee
+        publisher: "IEEE Access"
+        releaseDate: "2026"
+        journal: "IEEE Access"
+        date: 2026
+        url: https://doi.org/10.1109/ACCESS.2026.3695573
+
+      - title: "BiGraspFormer: End-to-End Bimanual Grasp Transformer"
+        authors:
+          - Kangmin Kim
+          - Seunghyeok Back
+          - Geonhyup Lee
+          - Sangbeom Lee
+          - Sangjun Noh
+          - Kyoobin Lee
+        publisher: "2026 IEEE International Conference on Robotics and Automation (ICRA)"
+        releaseDate: 2026-06
+        journal: "2026 IEEE International Conference on Robotics and Automation (ICRA)"
+        date: 2026-06
+        url: https://doi.org/10.1109/ICRA57385.2026.11696482
+
+      - title: "GraspClutter6D: A Large-Scale Real-World Dataset for Robust Perception and Grasping in Cluttered Scenes"
+        authors:
+          - Seunghyeok Back
+          - Joosoon Lee
+          - Kangmin Kim
+          - Heeseon Rho
+          - Geonhyup Lee
+          - Raeyoung Kang
+          - Sangbeom Lee
+          - Sangjun Noh
+          - Youngjin Lee
+          - Taeyeop Lee
+          - Kyoobin Lee
+        publisher: "IEEE Robotics and Automation Letters"
+        releaseDate: 2025-10
+        journal: "IEEE Robotics and Automation Letters"
+        date: 2025-10
+        url: https://doi.org/10.1109/LRA.2025.3601045
+
+      - title: "High-Quality Unknown Object Instance Segmentation via Quadruple Boundary Error Refinement"
+        authors:
+          - Seunghyeok Back
+          - Sangbeom Lee
+          - Kangmin Kim
+          - Joosoon Lee
+          - Sungho Shin
+          - Jemo Maeng
+          - Kyoobin Lee
+        publisher: "2025 IEEE International Conference on Robotics and Automation (ICRA)"
+        releaseDate: 2025-05
+        journal: "2025 IEEE International Conference on Robotics and Automation (ICRA)"
+        date: 2025-05
+        url: https://doi.org/10.1109/ICRA55743.2025.11127393
+
+      - title: "TelePulse: Enhancing the Teleoperation Experience through Biomechanical Simulation-Based Electrical Muscle Stimulation in Virtual Reality"
+        authors:
+          - Seokhyun Hwang
+          - Seongjun Kang
+          - Jeongseok Oh
+          - Jeongju Park
+          - Semoo Shin
+          - Yiyue Luo
+          - Joseph DelPreto
+          - Sangbeom Lee
+          - Kyoobin Lee
+          - Wojciech Matusik
+          - Daniela Rus
+          - SeungJun Kim
+        publisher: "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems"
+        releaseDate: 2025-04
+        journal: "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems"
+        date: 2025-04
+        url: https://doi.org/10.1145/3706598.3713767
+
+      - title: "GOD 물체 3D 스캔 데이터셋"
+        authors:
+          - Heeseon Rho
+          - Seunghyeok Back
+          - Sangjun Noh
+          - Kangmin Kim
+          - Sangbeom Lee
+          - Geonhyup Lee
+          - Joosoon Lee
+          - Raeyoung Kang
+          - Kyoobin Lee
+        publisher: "한국로봇학회"
+        releaseDate: "2023"
+        journal: "한국로봇학회"
+        date: 2023
+
+      - title: "D2S: 강화학습을 이용한 매니퓰레이터 제어를 위한 보상 빈도 기반의 커리큘럼 학습 개발"
+        authors:
+          - Sangbeom Lee
+          - Taewon Kim
+          - Seunghyeok Back
+          - Kyoobin Lee
+        publisher: "제어로봇시스템학회 국내학술대회 논문집"
+        releaseDate: "2021"
+        journal: "제어로봇시스템학회 국내학술대회 논문집"
+        date: 2021
+
+    Interests:
+      - name: Robot Vision
+        icon: fa-solid fa-eye
+        keywords: "Computer Vision Systems for Mobile Robots, Open-Vocabulary 3D Object Detection, Instance Segmentation"
+        summary: "Computer Vision Systems for Mobile Robots, Open-Vocabulary 3D Object Detection, Instance Segmentation"
+
+      - name: Robotic Manipulation
+        icon: fa-solid fa-robot
+        keywords: "Deep Learning for Robotic Manipulation, Robotic Grasping"
+        summary: "Deep Learning for Robotic Manipulation, Robotic Grasping"

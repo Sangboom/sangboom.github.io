@@ -1,115 +1,96 @@
 ---
 ---
 
-@string{aps = {American Physical Society,}}
-
-@book{einstein1920relativity,
-  title     = {Relativity: the Special and General Theory},
-  author    = {Einstein, Albert},
-  year      = {1920},
-  publisher = {Methuen & Co Ltd},
-  html      = {relativity.html}
+@article{lee2026selferror,
+  abbr        = {IEEE Access},
+  title       = {Self-Error Estimation and Dual Refinement Plug-in for High-Quality Instance Segmentation},
+  author      = {Lee, Sangbeom and Back, Seunghyeok and Kim, Kangmin and Shin, Sungho and Lee, Kyoobin},
+  journal     = {IEEE Access},
+  volume      = {14},
+  pages       = {86240--86256},
+  year        = {2026},
+  doi         = {10.1109/ACCESS.2026.3695573},
+  selected    = {true},
+  bibtex_show = {true}
 }
 
-@book{einstein1956investigations,
-  bibtex_show = {true},
-  title       = {Investigations on the Theory of the Brownian Movement},
-  author      = {Einstein, Albert},
-  year        = {1956},
-  publisher   = {Courier Corporation},
-  preview     = {brownian-motion.gif}
+@inproceedings{kim2026bigraspformer,
+  abbr        = {ICRA},
+  title       = {{BiGraspFormer}: End-to-End Bimanual Grasp Transformer},
+  author      = {Kim, Kangmin and Back, Seunghyeok and Lee, Geonhyup and Lee, Sangbeom and Noh, Sangjun and Lee, Kyoobin},
+  abstract    = {Bimanual grasping is essential for robots to handle large and complex objects. However, existing methods either focus solely on single-arm grasping or employ separate grasp generation and bimanual evaluation stages, leading to coordination problems including collision risks and unbalanced force distribution. To address these limitations, we propose BiGraspFormer, a unified end-to-end transformer framework that directly generates coordinated bimanual grasps from object point clouds. Our key idea is the Single-Guided Bimanual (SGB) strategy, which first generates diverse single grasp candidates using a transformer decoder, then leverages their learned features through specialized attention mechanisms to jointly predict bimanual poses and quality scores. This conditioning strategy reduces the complexity of the 12-DoF search space while ensuring coordinated bimanual manipulation. Comprehensive simulation experiments and real-world validation demonstrate that BiGraspFormer consistently outperforms existing methods while maintaining efficient inference speed (<0.05s), confirming the effectiveness of our framework. Code and supplementary materials are available at https://sites.google.com/view/bigraspformer},
+  booktitle   = {2026 IEEE International Conference on Robotics and Automation (ICRA)},
+  pages       = {10291--10298},
+  year        = {2026},
+  month       = {jun},
+  doi         = {10.1109/ICRA57385.2026.11696482},
+  arxiv       = {2509.19142},
+  website     = {https://sites.google.com/view/bigraspformer},
+  selected    = {true},
+  bibtex_show = {true}
 }
 
-@article{einstein1950meaning,
-  abbr        = {AJP},
-  bibtex_show = {true},
-  title       = {The meaning of relativity},
-  author      = {Einstein, Albert and Taub, AH},
-  journal     = {American Journal of Physics},
-  volume      = {18},
-  number      = {6},
-  pages       = {403--404},
-  year        = {1950},
-  publisher   = {American Association of Physics Teachers}
+@article{back2025graspclutter6d,
+  abbr        = {RA-L},
+  title       = {{GraspClutter6D}: A Large-Scale Real-World Dataset for Robust Perception and Grasping in Cluttered Scenes},
+  author      = {Back, Seunghyeok and Lee, Joosoon and Kim, Kangmin and Rho, Heeseon and Lee, Geonhyup and Kang, Raeyoung and Lee, Sangbeom and Noh, Sangjun and Lee, Youngjin and Lee, Taeyeop and Lee, Kyoobin},
+  abstract    = {Robust grasping in cluttered environments remains an open challenge in robotics. While benchmark datasets have significantly advanced deep learning methods, they mainly focus on simplistic scenes with light occlusion and insufficient diversity, limiting their applicability to practical scenarios. We present GraspClutter6D, a large-scale real-world grasping dataset featuring: (1) 1,000 highly cluttered scenes with dense arrangements (14.1 objects/scene, 62.6\% occlusion), (2) comprehensive coverage across 200 objects in 75 environment configurations (bins, shelves, and tables) captured using four RGB-D cameras from multiple viewpoints, and (3) rich annotations including 736K 6D object poses and 9.3B feasible robotic grasps for 52K RGB-D images. We benchmark state-of-the-art segmentation, object pose estimation, and grasp detection methods to provide key insights into challenges in cluttered environments. Additionally, we validate the dataset's effectiveness as a training resource, demonstrating that grasping networks trained on GraspClutter6D significantly outperform those trained on existing datasets in both simulation and real-world experiments. The dataset, toolkit, and annotation tools are publicly available on our project website: https://sites.google.com/view/graspclutter6d.},
+  journal     = {IEEE Robotics and Automation Letters},
+  volume      = {10},
+  number      = {10},
+  pages       = {10498--10505},
+  year        = {2025},
+  month       = {oct},
+  doi         = {10.1109/LRA.2025.3601045},
+  arxiv       = {2504.06866},
+  website     = {https://sites.google.com/view/graspclutter6d},
+  selected    = {true},
+  bibtex_show = {true}
 }
 
-@article{PhysRev.47.777,
-  abbr              = {PhysRev},
-  title             = {Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?},
-  author            = {Einstein*†, A. and Podolsky*, B. and Rosen*, N.},
-  abstract          = {In a complete theory there is an element corresponding to each element of reality. A sufficient condition for the reality of a physical quantity is the possibility of predicting it with certainty, without disturbing the system. In quantum mechanics in the case of two physical quantities described by non-commuting operators, the knowledge of one precludes the knowledge of the other. Then either (1) the description of reality given by the wave function in quantum mechanics is not complete or (2) these two quantities cannot have simultaneous reality. Consideration of the problem of making predictions concerning a system on the basis of measurements made on another system that had previously interacted with it leads to the result that if (1) is false then (2) is also false. One is thus led to conclude that the description of reality as given by a wave function is not complete.},
-  journal           = {Phys. Rev.},
-  location          = {New Jersey},
-  volume            = {47},
-  issue             = {10},
-  pages             = {777--780},
-  numpages          = {0},
-  year              = {1935},
-  month             = {May},
-  publisher         = aps,
-  doi               = {10.1103/PhysRev.47.777},
-  url               = {https://link.aps.org/doi/10.1103/PhysRev.47.777},
-  html              = {https://journals.aps.org/pr/abstract/10.1103/PhysRev.47.777},
-  pdf               = {example_pdf.pdf},
-  altmetric         = {248277},
-  dimensions        = {true},
-  google_scholar_id = {qyhmnyLat1gC},
-  video             = {https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ},
-  additional_info   = {. *More Information* can be [found here](https://github.com/alshedivat/al-folio/)},
-  annotation        = {* Example use of superscripts<br>† Albert Einstein},
-  selected          = {true},
-  inspirehep_id     = {3255}
+@inproceedings{back2025quber,
+  abbr        = {ICRA},
+  title       = {High-Quality Unknown Object Instance Segmentation via Quadruple Boundary Error Refinement},
+  author      = {Back, Seunghyeok and Lee, Sangbeom and Kim, Kangmin and Lee, Joosoon and Shin, Sungho and Maeng, Jemo and Lee, Kyoobin},
+  abstract    = {Accurate and efficient segmentation of unknown objects in unstructured environments is essential for robotic manipulation. Unknown Object Instance Segmentation (UOIS), which aims to identify all objects in unknown categories and backgrounds, has become a key capability for various robotic tasks. However, existing methods struggle with over-segmentation and under-segmentation, leading to failures in manipulation tasks such as grasping. To address these challenges, we propose QuBER (Quadruple Boundary Error Refinement), a novel error-informed refinement approach for high-quality UOIS. QuBER first estimates quadruple boundary errors-true positive, true negative, false positive, and false negative pixels-at the instance boundaries of the initial segmentation. It then refines the segmentation using an error-guided fusion mechanism, effectively correcting both fine-grained and instance-level segmentation errors. Extensive evaluations on three public benchmarks demonstrate that QuBER outperforms state-of-the-art methods and consistently improves various UOIS methods while maintaining a fast inference time of less than 0.1 seconds. Furthermore, we show that QuBER improves the success rate of grasping target objects in cluttered environments. Code and supplementary materials are available at https://sites.google.com/view/uois-quber.},
+  booktitle   = {2025 IEEE International Conference on Robotics and Automation (ICRA)},
+  pages       = {13574--13581},
+  year        = {2025},
+  month       = {may},
+  doi         = {10.1109/ICRA55743.2025.11127393},
+  arxiv       = {2306.16132},
+  website     = {https://sites.google.com/view/uois-quber},
+  selected    = {true},
+  bibtex_show = {true}
 }
 
-@article{einstein1905molekularkinetischen,
-  title     = {{\"U}ber die von der molekularkinetischen Theorie der W{\"a}rme geforderte Bewegung von in ruhenden Fl{\"u}ssigkeiten suspendierten Teilchen},
-  author    = {Einstein, A.},
-  journal   = {Annalen der physik},
-  volume    = {322},
-  number    = {8},
-  pages     = {549--560},
-  year      = {1905},
-  publisher = {Wiley Online Library}
+@inproceedings{hwang2025telepulse,
+  abbr        = {CHI},
+  title       = {{TelePulse}: Enhancing the Teleoperation Experience through Biomechanical Simulation-Based Electrical Muscle Stimulation in Virtual Reality},
+  author      = {Hwang, Seokhyun and Kang, Seongjun and Oh, Jeongseok and Park, Jeongju and Shin, Semoo and Luo, Yiyue and DelPreto, Joseph and Lee, Sangbeom and Lee, Kyoobin and Matusik, Wojciech and Rus, Daniela and Kim, SeungJun},
+  booktitle   = {Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems},
+  pages       = {1--26},
+  year        = {2025},
+  month       = {apr},
+  doi         = {10.1145/3706598.3713767},
+  bibtex_show = {true}
 }
 
-@article{einstein1905movement,
-  abbr    = {Ann. Phys.},
-  title   = {Un the movement of small particles suspended in statiunary liquids required by the molecular-kinetic theory 0f heat},
-  author  = {Einstein, A.},
-  journal = {Ann. Phys.},
-  volume  = {17},
-  pages   = {549--560},
-  year    = {1905}
+@inproceedings{rho2023god,
+  abbr        = {KROS},
+  title       = {GOD 물체 3D 스캔 데이터셋},
+  author      = {Rho, Heeseon and Back, Seunghyeok and Noh, Sangjun and Kim, Kangmin and Lee, Sangbeom and Lee, Geonhyup and Lee, Joosoon and Kang, Raeyoung and Lee, Kyoobin},
+  booktitle   = {한국로봇학회},
+  year        = {2023},
+  bibtex_show = {true}
 }
 
-@article{einstein1905electrodynamics,
-  title  = {On the electrodynamics of moving bodies},
-  author = {Einstein, A.},
-  year   = {1905}
-}
-
-@article{einstein1905photoelectriceffect,
-  bibtex_show = {true},
-  abbr        = {Ann. Phys.},
-  title       = {{{\"U}ber einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt}},
-  author      = {Albert Einstein},
-  abstract    = {This is the abstract text.},
-  journal     = {Ann. Phys.},
-  volume      = {322},
-  number      = {6},
-  pages       = {132--148},
-  year        = {1905},
-  doi         = {10.1002/andp.19053220607},
-  award       = {Albert Einstein receveid the **Nobel Prize in Physics** 1921 *for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect*},
-  award_name  = {Nobel Prize}
-}
-
-@book{przibram1967letters,
-  bibtex_show = {true},
-  title       = {Letters on wave mechanics},
-  author      = {Einstein, Albert and Schrödinger, Erwin and Planck, Max and Lorentz, Hendrik Antoon and Przibram, Karl},
-  year        = {1967},
-  publisher   = {Vision},
-  preview     = {wave-mechanics.gif},
-  abbr        = {Vision}
+@inproceedings{lee2021d2s,
+  abbr        = {ICROS},
+  title       = {{D2S}: 강화학습을 이용한 매니퓰레이터 제어를 위한 보상 빈도 기반의 커리큘럼 학습 개발},
+  author      = {Lee, Sangbeom and Kim, Taewon and Back, Seunghyeok and Lee, Kyoobin},
+  booktitle   = {제어로봇시스템학회 국내학술대회 논문집},
+  pages       = {550--551},
+  year        = {2021},
+  bibtex_show = {true}
 }
